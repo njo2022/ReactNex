@@ -1,0 +1,113 @@
+
+.pageWrapper {
+  min-height: 100vh;
+  background: #181c23;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 40px;
+}
+
+.title {
+  color: #fff;
+  font-size: 2.3em;
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.underline {
+  display: block;
+  width: 220px;
+  height: 4px;
+  background: #00e6d2;
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+.formCard {
+  background: #232837;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,230,210,0.08);
+  padding: 32px 32px 18px 32px;
+  min-width: 340px;
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.formIntro {
+  color: #bfc7d5;
+  font-size: 1.08em;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input, .textarea {
+  background: #181c23;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 1em;
+  margin-bottom: 8px;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(0,230,210,0.08);
+}
+
+.input:focus, .textarea:focus {
+  border: 2px solid #00e6d2;
+}
+
+.button {
+  background: linear-gradient(90deg, #00e6d2 0%, #009e9e 100%);
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 0;
+  border-radius: 8px;
+  font-size: 1.1em;
+  box-shadow: 0 4px 16px rgba(0,230,210,0.15);
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #009e9e 0%, #00e6d2 100%);
+  box-shadow: 0 6px 24px rgba(0,230,210,0.25);
+}
+
+.directContact {
+  color: #bfc7d5;
+  font-size: 1em;
+  margin-top: 18px;
+  text-align: center;
+}
+
+.directContact a {
+  color: #00e6d2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.directContact a:hover {
+  text-decoration: underline;
+}
